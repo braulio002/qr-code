@@ -27,6 +27,11 @@ h1 {
     color: var(--slate-900);
 }
 
+.text {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
 p {
     margin: 0;
     font-weight: 400;
@@ -38,7 +43,7 @@ p {
     background-color: var(--white);
     border-radius: 20px;
     padding: 16px;
-    width: min(320px, 90vw);
+    width: min(290px, 90vw);
     text-align: center;
 }
 
