@@ -23,7 +23,7 @@ The goal was to practice layout structure, spacing, and responsive design princi
 
 ## How to View
 
-Open `index.html` in your browser.
+Open `https://braulio002.github.io/qr-code/` in your browser.
 
 ## Future Improvements
 
